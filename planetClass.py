@@ -11,6 +11,10 @@ class Planet:
         self.planetType = planetType
         self.star = star
         
+    def orbit(self):
+        return f"{self.name} is orbiting around {self.star}..."
+        
         
 
-planet = Planet("Earth","Terrestrial","")
+planet = Planet("Earth","Terrestrial","Sun")
+print(planet.orbit())
